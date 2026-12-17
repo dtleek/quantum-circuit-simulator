@@ -1,1 +1,1 @@
-# quantum-circuit-simulator-
+# quantum-circuit-simulator
